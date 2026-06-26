@@ -1,5 +1,4 @@
 import numpy as np
-
 # ---------- inputs ----------
 a      = 3                # shape of each X_i in the likelihood
 n      = 10               # sample size
